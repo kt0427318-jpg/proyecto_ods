@@ -1,0 +1,224 @@
+<!-- =========================
+ARCHIVO: index.html
+========================= -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoSmart City</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+    <!-- AOS Animations -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">EcoSmart City</h1>
+
+            <ul class="nav-links">
+                <li><a href="#problema">Problema</a></li>
+                <li><a href="#solucion">Solución</a></li>
+                <li><a href="#beneficios">Beneficios</a></li>
+                <li><a href="#tecnologias">Tecnologías</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <div class="hero-content" data-aos="fade-right">
+            <h2>Transformando ciudades para salvar el planeta</h2>
+
+            <p>
+                Tecnología inteligente para combatir el cambio climático
+                y reducir la contaminación ambiental.
+            </p>
+
+            <a href="#contacto" class="btn">Únete al cambio</a>
+        </div>
+
+        <div class="hero-image" data-aos="fade-left">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop"
+            alt="Ciudad Inteligente">
+        </div>
+
+    </section>
+
+    <!-- PROBLEMA -->
+    <section id="problema" class="section">
+
+        <h2 data-aos="fade-up">El Problema</h2>
+
+        <div class="cards">
+
+            <div class="card" data-aos="zoom-in">
+                <i class="fa-solid fa-smog"></i>
+                <h3>Contaminación</h3>
+                <p>
+                    Las emisiones de CO₂ aumentan cada año y afectan
+                    la salud y el medio ambiente.
+                </p>
+            </div>
+
+            <div class="card" data-aos="zoom-in">
+                <i class="fa-solid fa-temperature-high"></i>
+                <h3>Calentamiento Global</h3>
+                <p>
+                    El cambio climático provoca temperaturas extremas
+                    y desastres naturales.
+                </p>
+            </div>
+
+            <div class="card" data-aos="zoom-in">
+                <i class="fa-solid fa-trash"></i>
+                <h3>Desperdicio</h3>
+                <p>
+                    El mal uso de recursos energéticos genera más contaminación.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SOLUCIÓN -->
+    <section id="solucion" class="section dark">
+
+        <h2 data-aos="fade-up">Nuestra Solución Tecnológica</h2>
+
+        <div class="solution-container">
+
+            <div class="solution-text" data-aos="fade-right">
+                <p>
+                    EcoSmart City utiliza sensores inteligentes IoT
+                    para monitorear la calidad del aire,
+                    temperatura y consumo energético en tiempo real.
+                </p>
+
+                <p>
+                    La plataforma analiza datos ambientales y propone
+                    soluciones ecológicas para crear ciudades sostenibles.
+                </p>
+            </div>
+
+            <div class="solution-image" data-aos="fade-left">
+                <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=1200&auto=format&fit=crop"
+                alt="Tecnología Verde">
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- BENEFICIOS -->
+    <section id="beneficios" class="section">
+
+        <h2 data-aos="fade-up">Beneficios</h2>
+
+        <div class="cards">
+
+            <div class="card" data-aos="flip-left">
+                <i class="fa-solid fa-leaf"></i>
+                <h3>Menos Contaminación</h3>
+                <p>
+                    Reduce emisiones dañinas para el planeta.
+                </p>
+            </div>
+
+            <div class="card" data-aos="flip-left">
+                <i class="fa-solid fa-bolt"></i>
+                <h3>Ahorro Energético</h3>
+                <p>
+                    Optimiza el uso de energía en hogares y ciudades.
+                </p>
+            </div>
+
+            <div class="card" data-aos="flip-left">
+                <i class="fa-solid fa-city"></i>
+                <h3>Ciudades Inteligentes</h3>
+                <p>
+                    Mejora la calidad de vida mediante tecnología sostenible.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- TECNOLOGÍAS -->
+    <section id="tecnologias" class="section dark">
+
+        <h2 data-aos="fade-up">Tecnologías Utilizadas</h2>
+
+        <div class="tech-container">
+
+            <div class="tech" data-aos="zoom-in">
+                <i class="fa-brands fa-html5"></i>
+                <h3>HTML5</h3>
+            </div>
+
+            <div class="tech" data-aos="zoom-in">
+                <i class="fa-brands fa-css3-alt"></i>
+                <h3>CSS3</h3>
+            </div>
+
+            <div class="tech" data-aos="zoom-in">
+                <i class="fa-brands fa-js"></i>
+                <h3>JavaScript</h3>
+            </div>
+
+            <div class="tech" data-aos="zoom-in">
+                <i class="fa-solid fa-microchip"></i>
+                <h3>IoT</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="contact">
+
+        <h2 data-aos="fade-up">Sé parte del cambio</h2>
+
+        <p data-aos="fade-up">
+            Juntos podemos crear un futuro más limpio y sostenible.
+        </p>
+
+        <button class="btn" id="btn-alert">
+            Contáctanos
+        </button>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 EcoSmart City | Acción por el Clima</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+    <!-- AOS -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script>
+        AOS.init({
+            duration: 1200,
+            once: true
+        });
+    </script>
+
+</body>
+</html>
+
